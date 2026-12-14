@@ -2,9 +2,9 @@
 game modder & reverse engineer
 ### Contact
 write me letters in discord/tg/gmail
-**discord:** ``aengeer``
-**telegram:** ``aengeer143``
-**gmail:** ``ilya.endernio@gmail.com``
+* **discord:** ``aengeer``
+* **telegram:** ``aengeer143``
+* **gmail:** ``ilya.endernio@gmail.com``
 ### Featured 
 * aaaaaaa
 * Rust
